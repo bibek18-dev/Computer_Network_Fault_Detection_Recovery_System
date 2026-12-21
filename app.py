@@ -5,7 +5,7 @@ from datetime import datetime
 from network_monitor import check_device as check_tcp_device
 
 BASE = Path(__file__).resolve().parent
-DB = BASE / 'netguard.db'
+DB = Path('/tmp/netguard.db')
 app = Flask(__name__)
 lock = threading.Lock()
 monitor_state = {'running': False, 'thread': None, 'interval': 10}
